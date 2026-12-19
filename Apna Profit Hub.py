@@ -103,17 +103,17 @@ with tab2:
     with p1:
         with st.container(border=True):
             st.subheader("🥉 Basic Listing")
-            st.metric("शुल्क (Fee)", "₹ 999 / महीना")
+            st.metric("शुल्क (Fee)", "₹ 499 / महीना")
             st.write("✅ कैटेगरी में बिज़नेस लिस्टिंग\n\n✅ कूपन कोड सुविधा\n\n✅ डायरेक्ट WhatsApp बटन")
     with p2:
         with st.container(border=True):
             st.subheader("🥇 Featured Top Ad")
-            st.metric("शुल्क (Fee)", "₹ 2,499 / महीना")
+            st.metric("शुल्क (Fee)", "₹ 999 / महीना")
             st.write("✅ होमपेज पर सबसे ऊपर दिखेगा\n\n✅ 'SPONSORED' बैज\n\n✅ 3x ज़्यादा ग्राहक लीड्स")
     with p3:
         with st.container(border=True):
             st.subheader("💎 Pay-Per-Lead")
-            st.metric("शुल्क (Fee)", "₹ 15 / ग्राहक")
+            st.metric("शुल्क (Fee)", "₹ 10 / ग्राहक")
             st.write("✅ केवल पक्के ग्राहक मिलने पर पैसे दें\n\n✅ सोलर और प्रॉपर्टी के लिए बेस्ट\n\n✅ पूरी पारदर्शिता")
 
     st.markdown("---")
